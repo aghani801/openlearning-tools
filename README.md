@@ -1,3 +1,45 @@
 # OpenLearning Tools
 
-A directory and shared documentation for five local-first open-source eLearning utilities.
+**An open-source, local-first toolkit for digital learning quality assurance, authoring, analytics and localization.**
+
+[Open the central portal](https://aghani801.github.io/openlearning-tools/) (requires GitHub Pages activation) · [Getting started](docs/GETTING_STARTED.md) · [Machine-readable catalog](catalog.json)
+
+![OpenLearning Tools ecosystem diagram](docs/ecosystem.svg)
+
+## Purpose
+
+Educators, instructional designers and smaller learning teams often need targeted utilities for recurring technical checks without a paid service or complex installation. This collection provides five independent browser-based applications. It is newly launched (v0.1.0); community adoption and external contribution metrics are not yet established.
+
+## Applications
+
+| Tool | Purpose | Live application | Source | Test evidence |
+| --- | --- | --- | --- | --- |
+| **OpenSCORM Toolkit** | Inspect ZIP packages and manifest references before LMS deployment. Find missing files and export structural findings. | [Launch](https://aghani801.github.io/open-scorm-toolkit/) | [Repository](https://github.com/aghani801/open-scorm-toolkit) | [6/6 passed](https://github.com/aghani801/open-scorm-toolkit/actions/runs/49203266126) |
+| **LearnAccess** | Review HTML for common accessibility issues and calculate WCAG color contrast ratios. | [Launch](https://aghani801.github.io/open-elearning-accessibility/) | [Repository](https://github.com/aghani801/open-elearning-accessibility) | [5/5 passed](https://github.com/aghani801/open-elearning-accessibility/actions/runs/49205507429) |
+| **OpenInteract** | Author quizzes, flashcards and matching practice, preview learner feedback and export portable activities. | [Launch](https://aghani801.github.io/open-learning-interactions/) | [Repository](https://github.com/aghani801/open-learning-interactions) | [9/9 passed](https://github.com/aghani801/open-learning-interactions/actions/runs/49205519179) |
+| **OpenxAPI Lab** | Build and validate a subset of xAPI statements, detect duplicate IDs and explore synthetic learning events. | [Launch](https://aghani801.github.io/open-xapi-lab/) | [Repository](https://github.com/aghani801/open-xapi-lab) | [7/7 passed](https://github.com/aghani801/open-xapi-lab/actions/runs/49205513868) |
+| **LearnLocalize** | Compare translation strings, preserve placeholders and review WebVTT subtitle timing. | [Launch](https://aghani801.github.io/open-elearning-localization/) | [Repository](https://github.com/aghani801/open-elearning-localization) | [8/8 passed](https://github.com/aghani801/open-elearning-localization/actions/runs/49205510891) |
+
+All five linked applications have successful GitHub Pages deployment records: [OpenSCORM Toolkit](https://github.com/aghani801/open-scorm-toolkit/actions/runs/49203264993) · [LearnAccess](https://github.com/aghani801/open-elearning-accessibility/actions/runs/49207787565) · [OpenInteract](https://github.com/aghani801/open-learning-interactions/actions/runs/49207798893) · [OpenxAPI Lab](https://github.com/aghani801/open-xapi-lab/actions/runs/49207809938) · [LearnLocalize](https://github.com/aghani801/open-elearning-localization/actions/runs/49207819624). These are historical workflow results, not live uptime monitoring or independent browser or security certification.
+
+## Central portal
+
+The hub includes a searchable directory, category filtering, a downloadable JSON catalog and shared user and contributor documentation. All cards and links are available even when JavaScript is disabled. No application data is sent to the hub, and no runtime libraries or API keys are required.
+
+To serve locally: run `python3 -m http.server 8000 --bind 127.0.0.1` in this repository, then open http://127.0.0.1:8000. Node.js 22+: `npm test` and `npm run check`.
+
+## Shared principles
+
+- Use synthetic samples and protect client information.
+- Prefer accessible native controls and local processing.
+- Document limitations and maintain regression tests.
+- Separate structural or heuristic findings from official conformance claims.
+- Never describe unverified community reach, security certifications or test results as facts.
+
+## Contribute
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), the [shared roadmap](ROADMAP.md) and the [MIT license](LICENSE). Report tool-specific issues in the corresponding repository. The hub and its associated projects are independent of LMS vendors and standards bodies.
+
+## Verification
+
+The linked application runs reported 35 passing unit tests in total. Hub tests are separate. See [verification records](docs/VERIFICATION.md) for exact scope and limitations.
