@@ -2,7 +2,7 @@
 
 **An open-source, local-first toolkit for digital learning quality assurance, authoring, analytics and localization.**
 
-[Open the central portal](https://aghani801.github.io/openlearning-tools/) (requires GitHub Pages activation) · [Getting started](docs/GETTING_STARTED.md) · [Machine-readable catalog](catalog.json)
+[Open the central portal](https://aghani801.github.io/openlearning-tools/)  · [Getting started](docs/GETTING_STARTED.md) · [Machine-readable catalog](catalog.json)
 
 ![OpenLearning Tools ecosystem diagram](docs/ecosystem.svg)
 
@@ -51,3 +51,19 @@ The linked application runs reported 35 passing unit tests in total. Hub tests a
 - [OpenInteract preview](docs/previews/open-learning-interactions.webp)
 - [OpenxAPI Lab preview](docs/previews/open-xapi-lab.webp)
 - [LearnLocalize preview](docs/previews/open-elearning-localization.webp)
+
+## AI companion skills and prompts
+
+[Open the AI companion workbench](https://aghani801.github.io/openlearning-tools/ai.html) · [Setup and usage guide](docs/AI_GUIDE.md)
+
+Five reusable instruction-only Agent Skills and plain-text prompts support AI-assisted eLearning tasks. The browser workbench lets you select a workflow, copy its prompt or download the skill. No AI service is called from the site. Use Claude, ChatGPT, Gemini, Grok or another assistant manually, or install a compatible skill in an agent that supports the open Agent Skills format. Always use redacted or synthetic inputs and verify output in the appropriate tool.
+
+| Skill | Companion application | Portable prompt |
+| --- | --- | --- |
+| [SCORM remediation](skills/scorm-review/SKILL.md) | [OpenSCORM Toolkit](https://aghani801.github.io/open-scorm-toolkit/) | [Prompt](prompts/scorm-review.txt) |
+| [Accessibility remediation](skills/accessibility-review/SKILL.md) | [LearnAccess](https://aghani801.github.io/open-elearning-accessibility/) | [Prompt](prompts/accessibility-review.txt) |
+| [Interactive activity authoring](skills/interaction-authoring/SKILL.md) | [OpenInteract](https://aghani801.github.io/open-learning-interactions/) | [Prompt](prompts/interaction-authoring.txt) |
+| [Synthetic learning analytics](skills/xapi-analysis/SKILL.md) | [OpenxAPI Lab](https://aghani801.github.io/open-xapi-lab/) | [Prompt](prompts/xapi-analysis.txt) |
+| [Multilingual localization QA](skills/localization-qa/SKILL.md) | [LearnLocalize](https://aghani801.github.io/open-elearning-localization/) | [Prompt](prompts/localization-qa.txt) |
+
+Native installation is documented for Claude Code, Codex and Gemini CLI; availability depends on the host. Grok and regular chat interfaces can use the plain-text prompt. No provider affiliation or independently tested model compatibility is claimed.

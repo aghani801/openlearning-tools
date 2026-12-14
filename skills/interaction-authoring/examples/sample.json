@@ -1,0 +1,15 @@
+{
+  "title": "Digital learning basics",
+  "type": "quiz",
+  "items": [
+    {
+      "question": "What does LMS stand for?",
+      "options": [
+        "Learning management system",
+        "Local media service"
+      ],
+      "answer": 0,
+      "feedback": "An LMS manages and delivers learning."
+    }
+  ]
+}

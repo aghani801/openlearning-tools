@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "level": "error",
+      "code": "IMG_ALT",
+      "message": "Image missing alt attribute: diagram.png"
+    },
+    {
+      "level": "warning",
+      "code": "CONTROL_NAME",
+      "message": "Review unnamed button"
+    }
+  ]
+}

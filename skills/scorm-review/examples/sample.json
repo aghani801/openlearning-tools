@@ -1,0 +1,25 @@
+{
+  "version": "1.2",
+  "issues": [
+    {
+      "level": "error",
+      "code": "MISSING_FILE",
+      "message": "missing.css"
+    }
+  ],
+  "resources": [
+    {
+      "id": "RES",
+      "href": "lesson.html",
+      "type": "sco"
+    }
+  ],
+  "inventory": [
+    {
+      "name": "imsmanifest.xml"
+    },
+    {
+      "name": "lesson.html"
+    }
+  ]
+}

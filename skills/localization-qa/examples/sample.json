@@ -1,0 +1,13 @@
+{
+  "source": {
+    "welcome": "Welcome, {name}!",
+    "button": "Start module"
+  },
+  "target": {
+    "welcome": "¡Hola, {name}!",
+    "button": "Iniciar módulo"
+  },
+  "glossary": {
+    "module": "módulo"
+  }
+}
