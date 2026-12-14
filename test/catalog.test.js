@@ -9,3 +9,5 @@ test('multi word query',()=>assert.equal(filterCatalog(projects,'subtitle transl
 test('category and query intersect',()=>assert.equal(filterCatalog(projects,'contrast','Quality assurance').length,1));
 test('no results',()=>assert.equal(filterCatalog(projects,'unmatched text','Analytics').length,0));
 test('static cards, links and safe destinations match catalog',()=>{const html=read('index.html');for(const p of projects){assert.ok(html.includes('data-id="'+p.id+'"'));for(const k of ['live','source','checks','deployment']){assert.ok(html.includes('href="'+p[k]+'"'));assert.ok(['github.com','aghani801.github.io'].includes(new URL(p[k]).hostname));assert.equal(new URL(p[k]).protocol,'https:');}}});
+
+test('local WebP previews have valid RIFF container lengths and matching image paths',()=>{const html=read('index.html');for(const p of projects){const path='docs/previews/'+p.id+'.webp';const bytes=readFileSync(new URL('../'+path,import.meta.url));assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');assert.equal(bytes.readUInt32LE(4)+8,bytes.length);assert.ok(html.includes('src="'+path+'"'));}});
