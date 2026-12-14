@@ -1,0 +1,15 @@
+{
+  "humanApproved": false,
+  "checks": [
+    {
+      "id": "accessibility",
+      "status": "pending",
+      "evidence": ""
+    },
+    {
+      "id": "alignment",
+      "status": "pass",
+      "evidence": "Fictional review 01"
+    }
+  ]
+}

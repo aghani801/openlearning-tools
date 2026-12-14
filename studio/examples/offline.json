@@ -1,0 +1,20 @@
+{
+  "mbps": 1,
+  "assets": [
+    {
+      "id": "lesson",
+      "bytes": 200000,
+      "remote": false
+    },
+    {
+      "id": "video",
+      "bytes": 12000000,
+      "remote": false
+    },
+    {
+      "id": "font",
+      "bytes": 40000,
+      "remote": true
+    }
+  ]
+}

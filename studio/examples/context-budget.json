@@ -1,0 +1,29 @@
+{
+  "maxBytes": 180,
+  "blocks": [
+    {
+      "id": "objective",
+      "text": "Recognize a suspicious message and choose the reporting action.",
+      "required": true,
+      "priority": 100
+    },
+    {
+      "id": "policy",
+      "text": "Use the approved reporting channel. Verify local policy.",
+      "required": true,
+      "priority": 100
+    },
+    {
+      "id": "duplicate",
+      "text": "Use the approved reporting channel. Verify local policy.",
+      "required": false,
+      "priority": 80
+    },
+    {
+      "id": "example",
+      "text": "A fictional message provides a practice scenario for learners to review.",
+      "required": false,
+      "priority": 20
+    }
+  ]
+}

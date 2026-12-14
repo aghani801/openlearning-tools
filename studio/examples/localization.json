@@ -1,0 +1,14 @@
+{
+  "source": [
+    {
+      "id": "s1",
+      "text": "Welcome, {name}."
+    }
+  ],
+  "target": [
+    {
+      "id": "s1",
+      "text": "Bienvenue."
+    }
+  ]
+}

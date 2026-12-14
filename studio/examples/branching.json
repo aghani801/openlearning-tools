@@ -1,0 +1,32 @@
+{
+  "start": "intro",
+  "nodes": [
+    {
+      "id": "intro",
+      "terminal": false,
+      "next": [
+        "practice",
+        "review"
+      ]
+    },
+    {
+      "id": "practice",
+      "terminal": false,
+      "next": [
+        "finish"
+      ]
+    },
+    {
+      "id": "review",
+      "terminal": false,
+      "next": [
+        "review"
+      ]
+    },
+    {
+      "id": "finish",
+      "terminal": true,
+      "next": []
+    }
+  ]
+}

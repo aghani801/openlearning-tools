@@ -1,0 +1,8 @@
+{
+  "input": 10000,
+  "cached": 4000,
+  "output": 1000,
+  "inputRate": 3,
+  "cachedRate": 0.3,
+  "outputRate": 15
+}
